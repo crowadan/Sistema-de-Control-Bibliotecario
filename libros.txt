@@ -1,0 +1,5 @@
+1|Cien años de soledad|Gabriel García Márquez|Novela|1967|Sudamericana|5|5
+2|El principito|Antoine de Saint-Exupéry|Fábula|1943|Reynal & Hitchcock|4|4
+3|Don Quijote de la Mancha|Miguel de Cervantes|Clásico|1605|Francisco de Robles|3|3
+4|1984|George Orwell|Distopía|1949|Secker & Warburg|6|5
+5|El alquimista|Paulo Coelho|Ficción|1988|HarperCollins|5|5

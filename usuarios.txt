@@ -1,0 +1,4 @@
+1|Adán|Crow|adancrow@gmail.com|6674260371|Estudiante|1
+2|Hector|Úrrea|hectorurrea@gmail.com|6674212434|Estudiante|0
+3|Max|Barreras|maxbarreras@gmail.com|6674221434|Estudiante|0
+4|Edmundo|Muñiz|edmundo@culiacan.tecnm.mx|6674331434|Docente|0
